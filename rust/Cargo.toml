@@ -1,0 +1,14 @@
+[package]
+name = "minepro_mobile"
+version = "1.2.0"
+edition = "2021"
+
+[lib]
+name = "minepro_mobile"
+crate-type = ["cdylib"]
+
+[dependencies]
+jni = "0.21"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ureq = { version = "2.10", features = ["json"] }
